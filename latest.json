@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.0.0/la-chapelle-shupian-crop-tool-v2.0.0.exe",
+    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.0.1/la-chapelle-shupian-crop-tool-v2.0.1.exe",
     "app":  "la-chapelle-shupian-crop-tool",
-    "version":  "2.0.0",
-    "notes":  "1. 全新沉浸式修图台界面（纯黑暗房 / 高定白廊一键切换）；2. 支持 800 + 750 同屏并排对比与单图放大，底部胶片条支持键盘方向键切图与拖入文件夹；3. 悬浮毛玻璃控制胶囊带滑动指示器与流畅微动效，支持黑/白 Logo 一键切换与 800 原图补边/居中裁切开关；4. 全部裁图规则与 ≤3MB 压缩限制保持不变。"
+    "version":  "2.0.1",
+    "notes":  "1. 完整恢复并升级一次性多选文件夹功能：支持系统弹窗一次框选多个文件夹、追加文件夹、一次拖入多个文件夹、队列管理与逐目录独立输出；2. 软件 exe 图标、窗口任务栏图标与界面左上角品牌区全部替换为拉夏贝尔真实店铺 Logo（深/浅模式自动适配白/黑 Logo）。"
 }
