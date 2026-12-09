@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.0.1/la-chapelle-shupian-crop-tool-v2.0.1.exe",
+    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.0.2/la-chapelle-shupian-crop-tool-v2.0.2.exe",
     "app":  "la-chapelle-shupian-crop-tool",
-    "version":  "2.0.1",
-    "notes":  "1. 完整恢复并升级一次性多选文件夹功能：支持系统弹窗一次框选多个文件夹、追加文件夹、一次拖入多个文件夹、队列管理与逐目录独立输出；2. 软件 exe 图标、窗口任务栏图标与界面左上角品牌区全部替换为拉夏贝尔真实店铺 Logo（深/浅模式自动适配白/黑 Logo）。"
+    "version":  "2.0.2",
+    "notes":  "新增「清空列表」功能（底部操作栏与顶栏文件夹队列浮层均支持一键清空已选文件夹与原图队列）。"
 }
