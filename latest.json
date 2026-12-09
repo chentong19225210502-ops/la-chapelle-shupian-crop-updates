@@ -1,6 +1,6 @@
 {
-  "app": "la-chapelle-shupian-crop-tool",
-  "version": "1.0.6",
-  "download_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v1.0.6/default.exe",
-  "notes": "基于 V1.0.6 原版逻辑，仅新增一次性多选文件夹功能；其他裁图、补边、抠图与成品覆盖规则沿用原版。"
+    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v1.0.7/la-chapelle-shupian-crop-tool-v1.0.7.exe",
+    "app":  "la-chapelle-shupian-crop-tool",
+    "version":  "1.0.7",
+    "notes":  "1. 新增深色/浅色（白色）Logo 一键切换，支持实时预览与批量裁图；2. 800 方图默认按原图自身边缘背景自适应补边（不再绑定固定旧影棚参考图）；3. 新增 800 补边开关：开启按原图背景补齐 1:1，关闭直接居中裁切 1:1。"
 }
