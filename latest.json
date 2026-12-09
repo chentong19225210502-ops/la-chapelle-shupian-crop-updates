@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v1.0.7/la-chapelle-shupian-crop-tool-v1.0.7.exe",
+    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.0.0/la-chapelle-shupian-crop-tool-v2.0.0.exe",
     "app":  "la-chapelle-shupian-crop-tool",
-    "version":  "1.0.7",
-    "notes":  "1. 新增深色/浅色（白色）Logo 一键切换，支持实时预览与批量裁图；2. 800 方图默认按原图自身边缘背景自适应补边（不再绑定固定旧影棚参考图）；3. 新增 800 补边开关：开启按原图背景补齐 1:1，关闭直接居中裁切 1:1。"
+    "version":  "2.0.0",
+    "notes":  "1. 全新沉浸式修图台界面（纯黑暗房 / 高定白廊一键切换）；2. 支持 800 + 750 同屏并排对比与单图放大，底部胶片条支持键盘方向键切图与拖入文件夹；3. 悬浮毛玻璃控制胶囊带滑动指示器与流畅微动效，支持黑/白 Logo 一键切换与 800 原图补边/居中裁切开关；4. 全部裁图规则与 ≤3MB 压缩限制保持不变。"
 }
