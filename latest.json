@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.0.3/la-chapelle-shupian-crop-tool-v2.0.3.exe",
-    "app":  "la-chapelle-shupian-crop-tool",
-    "version":  "2.0.3",
-    "notes":  "1. 修复国内无代理环境下检查更新报 WinError 10054 的问题，内置 4 条国内加速与官方自动回退线路，并提供国内加速下载入口；2. 顶栏更新入口升级为带云端升级图标的清晰「检查更新」按钮。"
+    "app": "la-chapelle-shupian-crop-tool",
+    "version": "2.1.0",
+    "download_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.0/la-chapelle-shupian-crop-tool-v2.1.0.exe",
+    "notes": "1. 支持拖入大文件夹自动识别里面的全部子文件夹（自动跳过已有输出目录）；\n2. 去掉 800 背景补边，移除「800 居中裁切」选项，800 统一直接居中裁切 1:1；\n3. 新增「无 Logo」选项，支持黑 / 白 / 无 Logo 实时切换预览与导出；\n4. 裁完后的图按扫描顺序顺次命名 1.jpg、2.jpg、3.jpg…；\n5. 修复拖入文件夹后卡在拖放提示画面的问题；\n6. 导出 800 时自动新建 sku 文件夹并存入 800 第一张图 1.jpg；\n7. 原 750 输出文件夹改名为「详情」。"
 }
