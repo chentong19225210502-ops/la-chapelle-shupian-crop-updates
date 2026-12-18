@@ -1,6 +1,6 @@
 {
     "app": "la-chapelle-shupian-crop-tool",
-    "version": "2.1.0",
-    "download_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.0/la-chapelle-shupian-crop-tool-v2.1.0.exe",
-    "notes": "1. 支持拖入大文件夹自动识别里面的全部子文件夹（自动跳过已有输出目录）；\n2. 去掉 800 背景补边，移除「800 居中裁切」选项，800 统一直接居中裁切 1:1；\n3. 新增「无 Logo」选项，支持黑 / 白 / 无 Logo 实时切换预览与导出；\n4. 裁完后的图按扫描顺序顺次命名 1.jpg、2.jpg、3.jpg…；\n5. 修复拖入文件夹后卡在拖放提示画面的问题；\n6. 导出 800 时自动新建 sku 文件夹并存入 800 第一张图 1.jpg；\n7. 原 750 输出文件夹改名为「详情」。"
+    "version": "2.1.1",
+    "download_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe",
+    "notes": "1. 修复左上角「已选文件夹」列表和右下角「日志」点击打不开的问题（彻底恢复查看、单个移出队列与清空列表功能）；\n2. 调整 800 方图生成方式：不拉伸、不放大裁切上下，按原比例完整放入 2000×2000 纯白画布，两边自然留白边；\n3. 修复大量图片加载缩略图时清空列表的竞态问题，以及窄屏预览框比例锁死。"
 }
