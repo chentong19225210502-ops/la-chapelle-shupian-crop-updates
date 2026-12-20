@@ -1,13 +1,14 @@
 {
     "app": "la-chapelle-shupian-crop-tool",
-    "version": "2.1.1",
-    "download_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe",
-    "github_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe",
+    "version": "2.2.0",
+    "download_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-shupian-crop-tool-v2.2.0.exe",
+    "github_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-shupian-crop-tool-v2.2.0.exe",
     "mirror_urls": [
-        "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe",
-        "https://hk.gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe",
-        "https://gh-proxy.com/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe",
-        "https://ghfile.geekertao.top/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.1.1/la-chapelle-shupian-crop-tool-v2.1.1.exe"
+        "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-shupian-crop-tool-v2.2.0.exe",
+        "https://hk.gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-shupian-crop-tool-v2.2.0.exe",
+        "https://gh-proxy.com/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-shupian-crop-tool-v2.2.0.exe",
+        "https://ghfile.geekertao.top/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-shupian-crop-tool-v2.2.0.exe"
     ],
-    "notes": "1. 修复左上角「已选文件夹」列表和右下角「日志」点击打不开的问题（彻底恢复查看、单个移出队列与清空列表功能）；\n2. 调整 800 方图生成方式：不拉伸、不放大裁切上下，按原比例完整放入 2000×2000 纯白画布，两边自然留白边；\n3. 修复大量图片加载缩略图时清空列表的竞态问题，以及窄屏预览框比例锁死；\n4. 切换国内加速下载线路至实测可用的 gh-proxy.org。"
+    "ai_server_kit_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.2.0/la-chapelle-ai-cleaner-5060-kit-v1.0.0.zip",
+    "notes": "1. 新增「本地自动去白边」：不依赖显卡秒裁 1:1 左右硬白边与上下裁剪白边，同时完整保护白棚模特留白；\n2. 新增「局域网 5060 显卡 AI 清理」：点击底部悬浮条「去白边 / 原图清理」填入同事电脑 IP，即可自动无痕消除顶部品牌水印与底部促销横幅/蝴蝶结；\n3. 预览支持「5060 试看本张」「按住对比原图」，且试看过的图导出时自动复用缓存不重复耗时；\n4. 5060 离线时导出前智能提示，支持一键切换仅本地去白边继续导出。"
 }
