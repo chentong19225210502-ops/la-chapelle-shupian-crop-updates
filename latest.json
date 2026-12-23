@@ -1,17 +1,17 @@
 {
-  "version": "2.6.3",
+  "version": "2.6.4",
   "published_at": "2026-12-23",
-  "sha256": "28f79020f6538a3ba92fecef19797c369593d2db4edb9a1c39e522219e3d76ae",
-  "download_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe",
-  "github_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe",
-  "mirror_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe",
+  "sha256": "fc9fd87fbdc1546e60d40723278055f0070fc09a9b981b2fb07196d4d3bf5df6",
+  "download_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe",
+  "github_url": "https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe",
+  "mirror_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe",
   "mirror_urls": [
-    "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe",
-    "https://hk.gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe",
-    "https://gh-proxy.com/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe",
-    "https://ghfile.geekertao.top/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.3/la-chapelle-shupian-crop-tool-v2.6.3.exe"
+    "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe",
+    "https://hk.gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe",
+    "https://gh-proxy.com/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe",
+    "https://ghfile.geekertao.top/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.6.4/la-chapelle-shupian-crop-tool-v2.6.4.exe"
   ],
   "engine_url": "https://gh-proxy.org/https://github.com/chentong19225210502-ops/la-chapelle-shupian-crop-updates/releases/download/v2.4.0/la-chapelle-ai-cleaner-engine-v2.0.1.zip",
   "engine_version": "2.0.1",
-  "notes": "导出详情图时，自动在同级 750 文件夹保存一份相同的 1500×2000 竖图。文件名、编号和 Logo 均与详情图一致，800 和 sku 保持原有规则。"
+  "notes": "修复一键更新后提示找不到 python312.dll、无法自动打开的问题。更新完成后会自动进入新版工作台。保留原设置，详情图继续同步导出到 750 文件夹。"
 }
